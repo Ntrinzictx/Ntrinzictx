@@ -1,4 +1,4 @@
-# Hi, I'm Zavious McClain 👋
+# Hi, I'm Zavious McClain 👋🏽
 
 **Product Builder | AI Agents | Business Systems**  
 
@@ -10,13 +10,26 @@ I build for real business problems, not hypothetical use cases.
 
 ---
 
+## 🧩 What I'm Building
+
+One connected system for my device buyback business: getting found online, talking with customers, pricing devices and learning from market data, all built on one shared data foundation. Each piece solves a real operating problem today and is designed so it could grow into a product of its own.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg">
+    <img src="assets/ecosystem-light.svg" alt="How the CRS systems connect: SEO agent, website, AI intake agent and the CRS Portal on one shared data foundation" width="420">
+  </picture>
+</p>
+
+---
+
 ## 🚀 Selected Projects
 
 **CRS Intake Agent** · *In production*  
 An AI agent that turns customer conversations into qualified sales opportunities. It runs every day as the front door to the business, with business rules deciding and a person stepping in when needed.
 
 **CRS Portal** · *Active development*  
-A quoting and pricing engine built on one shared data model. It pulls pricing from multiple vendors, applies condition and margin rules, and updates prices without manual work.
+A quoting and pricing engine built on one shared data model. It pulls pricing from multiple vendors, applies condition and margin rules, and updates prices without manual work. It also powers a market pricing dashboard that tracks price history and flags unusual moves.
 
 **CRS SEO Agent** · *Active iteration*  
 An AI system that reviews search performance, finds growth opportunities, ranks what to do next and tracks the results.
