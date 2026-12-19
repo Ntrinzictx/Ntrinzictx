@@ -24,9 +24,6 @@ An AI system that reviews search performance, finds growth opportunities, ranks 
 **Ntrinzic Inventory System**  
 A framework that turns vehicle buying judgment into clear decision criteria: quality, cost, repair risk, capital and turnover.
 
-**Job Search System**  
-My own decision system for my career: opportunity scoring, hard screens, pipeline tracking, daily discovery and funnel analytics.
-
 *Case studies for each project are on the way.*
 
 ---
