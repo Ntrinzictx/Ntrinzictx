@@ -1,6 +1,6 @@
 # Hi, I'm Zavious McClain 👋
 
-**Product Builder | AI Agents | Business Systems**
+**Product Builder | AI Agents | Business Systems**  
 
 I turn business judgment into software.
 
@@ -12,19 +12,19 @@ I build for real business problems, not hypothetical use cases.
 
 ## 🚀 Selected Projects
 
-**CRS Intake Agent** · *In production*
+**CRS Intake Agent** · *In production*  
 An AI agent that turns customer conversations into qualified sales opportunities. It runs every day as the front door to the business, with business rules deciding and a person stepping in when needed.
 
-**CRS Portal** · *Active development*
+**CRS Portal** · *Active development*  
 A quoting and pricing engine built on one shared data model. It pulls pricing from multiple vendors, applies condition and margin rules, and updates prices without manual work.
 
-**CRS SEO Agent** · *Active iteration*
+**CRS SEO Agent** · *Active iteration*  
 An AI system that reviews search performance, finds growth opportunities, ranks what to do next and tracks the results.
 
-**Ntrinzic Inventory System**
+**Ntrinzic Inventory System**  
 A framework that turns vehicle buying judgment into clear decision criteria: quality, cost, repair risk, capital and turnover.
 
-**Job Search System**
+**Job Search System**  
 My own decision system for my career: opportunity scoring, hard screens, pipeline tracking, daily discovery and funnel analytics.
 
 *Case studies for each project are on the way.*
@@ -43,10 +43,10 @@ My own decision system for my career: opportunity scoring, hard screens, pipelin
 
 ## 🛠️ Tools I Work With
 
-**AI and building:** Claude, Claude Code, AI agents, MCP integrations
-**CRM and automation:** GoHighLevel, Salesforce, HubSpot
-**Web and analytics:** WordPress, Google Analytics 4, Google Tag Manager, Search Console
-**Automotive:** DealerCenter, dealer inventory feeds (CDK, Reynolds, Dealertrack, Tekion)
+**AI and building:** Claude, Claude Code, AI agents, MCP integrations  
+**CRM and automation:** GoHighLevel, Salesforce, HubSpot  
+**Web and analytics:** WordPress, Google Analytics 4, Google Tag Manager, Search Console  
+**Automotive:** DealerCenter, dealer inventory feeds (CDK, Reynolds, Dealertrack, Tekion)  
 
 ---
 
